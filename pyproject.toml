@@ -1,0 +1,12 @@
+[project]
+name = "naive-to-fast"
+version = "0.0.0"
+requires-python = ">=3.10"
+dependencies = ["numpy"]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+gpu = ["torch", "triton"]
+
+[tool.setuptools]
+packages = []
